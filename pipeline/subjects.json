@@ -1,0 +1,45 @@
+{
+  "subjects": {
+    "owner": {
+      "display_name": "Nuwan Perera",
+      "aliases": ["Nuwan", "Nuwan P."],
+      "names": {
+        "whatsapp": ["Nuwan Perera", "Nuwan"],
+        "messenger": ["Nuwan Perera"],
+        "sms": ["0771234567", "+94771234567"]
+      },
+      "relations": {
+        "Kamani Silva": "partner",
+        "Rohan Fernando": "friend",
+        "Aunt Mallika": "aunt",
+        "Chamara Dissanayake": "colleague",
+        "0779988776": "bank"
+      }
+    },
+    "kumari": {
+      "display_name": "Kamani Silva",
+      "aliases": ["Kamani"],
+      "names": {
+        "whatsapp": ["Kamani Silva", "Kamani"],
+        "messenger": ["Kamani Silva"],
+        "sms": ["0779988776"]
+      },
+      "relations": {
+        "Nuwan Perera": "partner",
+        "Rohan Fernando": "friend",
+        "Chamara Dissanayake": "colleague",
+        "0771234567": "bank"
+      }
+    }
+  },
+  "correspondent_names": {
+    "sms": {
+      "0771234567": "Nuwan Perera",
+      "0779988776": "Kamani Silva",
+      "0775566778": "Rohan Fernando",
+      "0773344556": "Chamara Dissanayake"
+    },
+    "whatsapp": {},
+    "messenger": {}
+  }
+}

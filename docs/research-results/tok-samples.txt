@@ -1,0 +1,96 @@
+# iPersona — tokenizer sample messages (Section A)
+# ALL MESSAGES BELOW ARE INVENTED BY THE RESEARCHER. No real chat data.
+# Format: <LANG>|<text>    LANG in {sinhala, singlish, english}
+# 30 messages per language, short and casual like real texts.
+# Counts verified 2026-11-12: 30 sinhala / 30 singlish / 30 english.
+
+sinhala|අම්මා මේක දැන් කොහොමද
+sinhala|මම නිට ගියාම කියන්න එපා
+sinhala|ඔයා දන්නවද මේක ගැන
+sinhala|අද නියමට ගොඩක් ගහයි
+sinhala|මට තනිකම ගන්න ඕන
+sinhala|ඔයාලා කොහොමද ඉන්නේ
+sinhala|මේ කෑල්ල ලස්සනයි
+sinhala|මම ගෙදර යනවා දැන්
+sinhala|කොහොමද ඔයාගේ දවස
+sinhala|ඔයාගේ ගෙදර මොනවද වැය
+sinhala|මම කෑගැටුමක් ගත්තා
+sinhala|ඒක මට හරිම ලියි
+sinhala|අද වැදගත්තු නියමටත් පස්සටම
+sinhala|ඔයා එයාලගේ වරණය කරනවද
+sinhala|මම ගොඩක් ඒක දැන්ම කියනවා
+sinhala|ඔයාට මොකද ඕනද මට
+sinhala|ඒක නම් මම බලාගෙන ඉන්නම්
+sinhala|එළියම තව මොනවද කරන්න ඕන
+sinhala|මට හිතෙනවා ඔයා ඇතිංගල් පාර්ටි එකට
+sinhala|ඒ ගැන අපි කතා කරමු පස්සේ
+sinhala|අම්මා කියනවා ඔයාට බය වෙන්න එපා
+sinhala|මම ඊයේ ගියාම කියන්න ඕන
+sinhala|ඔයාගේ ඇයි ඒක කියන්නේ
+sinhala|මේක ගොඩක් වැදගත්තු
+sinhala|මම ඔයාලට කියන්නම් පස්සේ
+sinhala|ඔයා කොහොමද අද දුක් දැනුණා
+sinhala|හෙට හවසට එන්නම්
+sinhala|ඒකට මට ටිකක් කාලයක් ඕන
+sinhala|මම දැන් කාර්ඩ් එකක් කියනවා
+sinhala|අද ගෙදර ඉන්න ලස්සන වායුගෝලයක් තියෙනවා
+singlish|amma meka dæna kohomada
+singlish|man nidha giya me kiyanna epa
+singlish|oya dannawada meka gana
+singlish|ada niyamæta godak gayayi
+singlish|mæta thunikama ganna oni
+singlish|oyala kohomada innæha
+singlish|me kælle lassanayi
+singlish|man gehæra yana wæ dan
+singlish|kohomada oyage dawasa
+singlish|oyage gehare mænæda wæya
+singlish|man kagætuma gættæ
+singlish|eka mata haruma liyi
+singlish|ada wædunæt næyamætæ passæhæma
+singlish|oya eyaalge varanaya karawæda
+singlish|man godak eka dæna kiyana wæ
+singlish|oya ta monada oni mata
+singlish|ekæ namæ mæm balægæna innæm
+singlish|eliya tama monada karanna oni
+singlish|mata hænæwa oya ætangæl pærti ekætæ
+singlish|ee gana api katha karamu passæhæ
+singlish|amma kiyana wæ oyata bæya wænnæ epæ
+singlish|man iye giya me kiyanna oni
+singlish|oyage æyi ee kiyannæha
+singlish|meka godak wædunætæ
+singlish|man oyala kiyannæm passæhæ
+singlish|oya kohomada ada dukæ dænuwæ
+singlish|hæta hæsætæ ennam
+singlish|eeKata mata tikak kælæwæk oni
+singlish|man dæna kærd ekak kiyana wæ
+singlish|ada monada thiyæne ehema godak balanawa
+english|yo how are you doing today
+english|did you eat yet or what
+english|i'm so tired of this week
+english|can you send me that file later
+english|let's meet up around six okay
+english|that's actually really funny you know
+english|i'll call you back in a bit
+english|we should talk about this tonight
+english|do you remember what i told you
+english|i finished it finally yay
+english|it's been raining all day here
+english|don't forget to bring the charger
+english|who else is coming to the party
+english|i'm running a bit late sorry
+english|that sounds like a really good idea
+english|can you send me the address again
+english|i'm on the way home right now
+english|just wanted to check in on you
+english|we got stuck in traffic for ages
+english|happy birthday hope you enjoy it
+english|let's keep it simple and cheap
+english|i'll ask her and let you know
+english|bring your umbrella it's going to rain
+english|why do you always take so long
+english|i've been thinking about what you said
+english|we should do that again sometime
+english|my phone battery is about to die
+english|text me when you get home safe
+english|i'm so glad you could make it
+english|see you tomorrow then take care

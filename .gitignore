@@ -1,0 +1,46 @@
+# Used by git and by `rsync --exclude-from=.gitignore` (no "!" rules: rsync does not read them).
+
+# chat data and models
+ipersona-data/
+raw/
+out/
+data/
+models/
+*.jsonl
+*.safetensors
+*.gguf
+*.sqlite
+*.db
+bot/import-*/
+bot/media-*/
+
+# secrets, keys, tokens
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.token
+*secret*
+*credentials*
+local.properties
+google-services.json
+
+# build and local state
+node_modules/
+.venv/
+venv/
+__pycache__/
+.wrangler/
+.gradle/
+.kotlin/
+build/
+dist/
+.cache/
+*.apk
+*.log
+*.tmp
+.DS_Store

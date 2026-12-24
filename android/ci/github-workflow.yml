@@ -1,0 +1,56 @@
+# Optional cloud build. To use it: copy to .github/workflows/android.yml (needs a GitHub login with
+# the "workflow" scope: gh auth refresh -s workflow) and add the ANDROID_KEYSTORE_B64 /
+# ANDROID_KEYSTORE_PASSWORD secrets. The default is the local build: ipersona/android/build.sh.
+
+name: iPersona Android
+
+on:
+  push:
+    branches: [main]
+    paths: ["ipersona/android/**", ".github/workflows/android.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: ipersona/android
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+
+      # Release signing key from repository secrets (same key every build → updates install over
+      # the old app). Without it the APK is signed with a throw-away debug key.
+      - name: Signing key
+        env:
+          KS: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KS" ]; then echo "$KS" | base64 -d > app/release.p12; echo "release key present"; else echo "no release key: debug-signed build"; fi
+
+      - name: Build APK
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: gradle --no-daemon assembleRelease
+
+      - name: Remove key
+        if: always()
+        run: rm -f app/release.p12
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ipersona-apk
+          path: ipersona/android/app/build/outputs/apk/release/*.apk
+          retention-days: 14

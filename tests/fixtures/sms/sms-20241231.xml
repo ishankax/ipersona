@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<smses count="10">
+  <sms date="1735661100000" type="1" body="machan ඔයා කොහොමද" address="0779988776" read="1" />
+  <sms date="1735661120000" type="2" body="එන්න ඕන" address="0779988776" read="1" />
+  <sms date="1735661140000" type="2" body="ok" address="0779988776" read="1" />
+  <sms date="1735661160000" type="1" body="call me on 0771234567" address="0779988776" read="1" />
+  <sms date="1735661180000" type="2" body="my NIC 199003150678" address="0779988776" read="1" />
+  <sms date="1735661200000" type="1" body="code 482913" address="0779988776" read="1" />
+  <sms date="1735661220000" type="2" body="account 01123456789" address="0779988776" read="1" />
+  <sms date="1735661240000" type="1" body="mail nuwan.perera@example.com" address="0779988776" read="1" />
+  <sms date="1735661260000" type="1" body="address No 42, Temple Lane, Colombo 05" address="0779988776" read="1" />
+  <sms date="1735661280000" type="2" body="invoice https://example.com/invoice/4821" address="0779988776" read="1" />
+</smses>

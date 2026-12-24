@@ -1,0 +1,10 @@
+# iPersona data pipeline — extra dependencies
+#
+# Everything else in pipeline/ uses the Python 3.10+ standard library only.
+# There is exactly one third-party dependency, and only one script needs it.
+
+# Token counting for pipeline/tokenizer_cost.py.
+# It reads a plain JSON vocabulary file (tokenizer.json) — no model weights,
+# no code execution from the hub, and it never touches trust_remote_code.
+# Install with:  pip install tokenizers
+tokenizers>=0.15

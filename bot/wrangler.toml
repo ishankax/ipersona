@@ -1,0 +1,62 @@
+# iPersona bot — Cloudflare Worker. Fill the two ids after `wrangler d1 create` / `wrangler vectorize create`.
+name = "ipersona-bot"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Non-secret settings. Secrets (BOT_TOKEN, WEBHOOK_SECRET, INFER_API_KEY, ADMIN_TOKEN) go in
+# `wrangler secret put` — never here.
+[vars]
+ALLOWED_USER_IDS = ""            # your Telegram user id(s), comma-separated — deploy.sh sets it from ~/ipersona-data/bot.env
+DEFAULT_PERSONA = "asha"       # persona id of the default persona (lowercase, no spaces)
+PERSONAS = "asha,bimali"   # ids used in import:history; only those in PERSONA_MODELS can chat
+INFER_URL = ""                   # e.g. https://xxxx.endpoints.huggingface.cloud/v1
+INFER_MODEL = "ipersona"         # model name sent to the endpoint when the persona is not in PERSONA_MODELS
+TURSO_URL = ""                   # libsql://…turso.io → chat store on Turso (secret TURSO_AUTH_TOKEN); empty → D1 below
+ASK_URL = "https://openrouter.ai/api/v1"   # /ask: uncensored hosted model (secret ASK_API_KEY)
+ASK_MODEL = "nousresearch/hermes-4-405b"   # best at who-said-what on real questions (2026-11-18)
+ASK_FALLBACK_MODEL = "cognitivecomputations/dolphin-mistral-24b-venice-edition"   # fully uncensored, used if ASK_MODEL refuses
+ASK_GPU_MODEL = ""               # /ask tries this model at INFER_URL first (an uncensored base served there)
+BIO_MODEL = "x-ai/grok-4.3"       # writes the Sinhala biographies (fluent Sinhala + frank; tested 2026-11-18)
+GPU_HOURLY = "0.44"               # what the GPU server costs per hour (cost screen in the app)
+ASK_PRIVATE = "1"                # ask OpenRouter for providers that do not collect data
+PERSONA_MODELS = ""              # per persona: "asha=you/ipersona-asha, bimali=you/ipersona-bimali@https://other-endpoint/v1"
+                                 # (model name, and after '@' its own endpoint when it is not INFER_URL)
+ACCESS_AUD = ""                  # Cloudflare Access application AUD tag for /app (leave empty to disable /app)
+ACCESS_TEAM = ""                 # your Access team name, e.g. "eudora" → eudora.cloudflareaccess.com
+OWNER_NAME = "me"                # how the persona should address you — exactly as in the training cards (deploy.sh overrides)
+OWNER_RELATION = "close friend"  # relation label for the system card — as in the training cards (deploy.sh overrides)
+MEMORY_MAX = "5"                 # memories per reply
+HISTORY_TURNS = "20"             # recent turns in the prompt
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ipersona"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[[vectorize]]
+binding = "VECTORS"
+index_name = "ipersona-memory"   # wrangler vectorize create ipersona-memory --dimensions=1024 --metric=cosine
+
+[[vectorize]]
+binding = "CHUNKS"
+index_name = "ipersona-chunks"   # wrangler vectorize create ipersona-chunks --dimensions=1024 --metric=cosine (+ metadata indexes persona/string, ts/number)
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "ipersona-media"   # wrangler r2 bucket create ipersona-media
+
+[ai]
+binding = "AI"
+
+[[durable_objects.bindings]]
+name = "CHAT"
+class_name = "ChatSession"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatSession"]
+
+[triggers]
+crons = ["30 0 * * *"]            # 00:30 UTC = 06:00 Asia/Colombo: facts + embedding backlog

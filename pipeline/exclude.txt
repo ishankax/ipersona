@@ -1,0 +1,14 @@
+# Correspondents whose messages must NOT be used for training.
+#
+# One name per line. Blank lines and lines starting with "#" are ignored.
+# Matching is case-insensitive and ignores extra spaces.
+#
+# Put here: anyone under 18, anyone who has not consented, and anyone whose
+# messages you do not want the model to imitate. Add the person's name exactly
+# as it appears in the export (phone numbers work too).
+#
+# Names listed here are dropped by filter_people.py before training data is built.
+
+# Example (fictional names used by the test fixtures):
+Unknown Minor
+0771112223

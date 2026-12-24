@@ -1,0 +1,229 @@
+[
+ {
+  "text": "kawada enne?",
+  "key": "kavada ane",
+  "skeleton": "kvd n",
+  "tokens": [
+   "kawada",
+   "enne"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "kewada enne",
+  "key": "kavada ane",
+  "skeleton": "kvd n",
+  "tokens": [
+   "kewada",
+   "enne"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "kawda",
+  "key": "kavda",
+  "skeleton": "kvd",
+  "tokens": [
+   "kawda"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "kwd",
+  "key": "kvd",
+  "skeleton": "kvd",
+  "tokens": [
+   "kwd"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "machang kohedha",
+  "key": "macan kohada",
+  "skeleton": "mcn khd",
+  "tokens": [
+   "machang",
+   "kohedha"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "aiyooo 🤩 mata epa",
+  "key": "aiyo mata apa",
+  "skeleton": "y mt p",
+  "tokens": [
+   "aiyooo",
+   "mata",
+   "epa"
+  ],
+  "emoji": [
+   "🤩"
+  ]
+ },
+ {
+  "text": "mokadha karanne... ehenam hari!",
+  "key": "mokada karane ahanam hari",
+  "skeleton": "mkd krn hnm hr",
+  "tokens": [
+   "mokadha",
+   "karanne",
+   "ehenam",
+   "hari"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "Oyaata kiyanna one dekak 😀",
+  "key": "oyata kiyana one dakak",
+  "skeleton": "yt kyn n dk",
+  "tokens": [
+   "Oyaata",
+   "kiyanna",
+   "one",
+   "dekak"
+  ],
+  "emoji": [
+   "😀"
+  ]
+ },
+ {
+  "text": "මේක දැන් කොහොමද",
+  "key": "maka dan kohomada",
+  "skeleton": "mk dn khmd",
+  "tokens": [
+   "මේක",
+   "දැන්",
+   "කොහොමද"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "bn bung bunn",
+  "key": "bn bun bun",
+  "skeleton": "bn bn bn",
+  "tokens": [
+   "bn",
+   "bung",
+   "bunn"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "hariii harrii",
+  "key": "hari hari",
+  "skeleton": "hr hr",
+  "tokens": [
+   "hariii",
+   "harrii"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "nangee nangi",
+  "key": "nange nangi",
+  "skeleton": "ng ng",
+  "tokens": [
+   "nangee",
+   "nangi"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "good night ❤️",
+  "key": "gud night",
+  "skeleton": "gd nght",
+  "tokens": [
+   "good",
+   "night"
+  ],
+  "emoji": [
+   "❤"
+  ]
+ },
+ {
+  "text": "thorana kiyanne",
+  "key": "torana kiyane",
+  "skeleton": "trn kyn",
+  "tokens": [
+   "thorana",
+   "kiyanne"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "shape eka",
+  "key": "sape aka",
+  "skeleton": "sp k",
+  "tokens": [
+   "shape",
+   "eka"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "chuti chooti",
+  "key": "cuti cuti",
+  "skeleton": "ct ct",
+  "tokens": [
+   "chuti",
+   "chooti"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "12.30ta enna",
+  "key": "1230ta ana",
+  "skeleton": "1230t n",
+  "tokens": [
+   "1230ta",
+   "enna"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "she said no",
+  "key": "se said no",
+  "skeleton": "s sd n",
+  "tokens": [
+   "she",
+   "said",
+   "no"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "",
+  "key": "",
+  "skeleton": "",
+  "tokens": [],
+  "emoji": []
+ },
+ {
+  "text": "   ",
+  "key": "",
+  "skeleton": "",
+  "tokens": [],
+  "emoji": []
+ },
+ {
+  "text": "a-b c_d",
+  "key": "ab cd",
+  "skeleton": "b cd",
+  "tokens": [
+   "ab",
+   "cd"
+  ],
+  "emoji": []
+ },
+ {
+  "text": "ok ok ok",
+  "key": "ok ok ok",
+  "skeleton": "k k k",
+  "tokens": [
+   "ok",
+   "ok",
+   "ok"
+  ],
+  "emoji": []
+ }
+]

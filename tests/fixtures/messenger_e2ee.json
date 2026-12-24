@@ -1,0 +1,36 @@
+{
+  "participants": [
+    "Nuwan Perera",
+    "Rohan Fernando"
+  ],
+  "threadName": "Rohan Fernando",
+  "messages": [
+    {
+      "senderName": "Nuwan Perera",
+      "text": "à¶†à¶ºà·”à¶¶à·à·€à¶±à·Š",
+      "timestamp": 1735661000000,
+      "type": "Generic",
+      "isUnsent": false,
+      "media": [],
+      "reactions": []
+    },
+    {
+      "senderName": "Rohan Fernando",
+      "text": "machan, enne wenna",
+      "timestamp": 1735661040000,
+      "type": "Generic",
+      "isUnsent": false,
+      "media": [],
+      "reactions": []
+    },
+    {
+      "senderName": "Nuwan Perera",
+      "text": "à¶•à¶±à·‘ à¶•à¶±à·‘",
+      "timestamp": 1735661080000,
+      "type": "Generic",
+      "isUnsent": false,
+      "media": [],
+      "reactions": []
+    }
+  ]
+}

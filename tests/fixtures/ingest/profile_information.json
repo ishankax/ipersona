@@ -1,0 +1,22 @@
+{
+  "profile_v2": {
+    "name": {"full_name": "Nuwan Perera", "first_name": "Nuwan", "last_name": "Perera"},
+    "emails": {"emails": ["nuwan.example@example.com"]},
+    "birthday": {"year": 1990, "month": 3, "day": 15},
+    "gender": {"gender_option": "MALE", "pronoun": "MALE"},
+    "current_city": {"name": "Colombo, Sri Lanka", "timestamp": 1500000000},
+    "hometown": {"name": "Kandy, Sri Lanka", "timestamp": 1500000000},
+    "relationship": {"status": "In a relationship", "partner": "Kamani Silva", "timestamp": 1600000000},
+    "education_experiences": [
+      {"name": "Ananda College", "school_type": "High School", "timestamp": 1300000000},
+      {"name": "University of Moratuwa", "school_type": "College", "concentrations": ["IT"], "timestamp": 1400000000}
+    ],
+    "work_experiences": [
+      {"employer": "Example Tech (Pvt) Ltd", "title": "Network Engineer", "timestamp": 1500000000}
+    ],
+    "languages": [{"name": "Sinhala"}, {"name": "English"}],
+    "phone_numbers": [{"phone_type": "Mobile", "phone_number": "+94771234567", "verified": true}],
+    "registration_timestamp": 1250000000,
+    "favorite_quotes": "à¶±à·à¶­à¶» à¶à¶¶à·à¶º"
+  }
+}

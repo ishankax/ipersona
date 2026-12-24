@@ -1,0 +1,158 @@
+# singlish_variants.txt - INVENTED Singlish spelling variants.
+#
+# Tab-separated, three columns:
+#   1. the invented variant set this row belongs to
+#   2. who wrote it: "subject" or "other"
+#   3. the message
+#
+# Every message mixes three spellings of the same word so a PMI
+# co-occurrence miner has signal. All the text is invented.
+
+aiyo	subject	aiyo aiyoo aiyooo
+aiyo	other	aiyo aiyooo aiyo
+aiyo	subject	aiyo aiyo aiyoo
+aiyo	other	aiyo aiyoo aiyooo
+aiyo	subject	aiyo aiyooo aiyo
+aiyo	other	aiyo aiyo aiyoo
+aiyo	subject	aiyo aiyoo aiyooo
+aiyo	other	aiyo aiyooo aiyo
+aiyo	subject	aiyo aiyo aiyoo
+aiyo	other	aiyo aiyoo aiyooo
+aiyo	subject	aiyo aiyooo aiyo
+aiyo	other	aiyo aiyo aiyoo
+bn	subject	bn bun bung
+bn	other	bn bung bunn
+bn	subject	bn bunn bn
+bn	other	bn bn bun
+bn	subject	bn bun bung
+bn	other	bn bung bunn
+bn	subject	bn bunn bn
+bn	other	bn bn bun
+bn	subject	bn bun bung
+bn	other	bn bung bunn
+bn	subject	bn bunn bn
+bn	other	bn bn bun
+ehenam	subject	ehenam ehenm ehenama
+ehenam	other	ehenam ehenama ehem
+ehenam	subject	ehenam ehem ehenam
+ehenam	other	ehenam ehenam ehenm
+ehenam	subject	ehenam ehenm ehenama
+ehenam	other	ehenam ehenama ehem
+ehenam	subject	ehenam ehem ehenam
+ehenam	other	ehenam ehenam ehenm
+ehenam	subject	ehenam ehenm ehenama
+ehenam	other	ehenam ehenama ehem
+ehenam	subject	ehenam ehem ehenam
+ehenam	other	ehenam ehenam ehenm
+hari	subject	hari harii hariii
+hari	other	hari hariii harrii
+hari	subject	hari harrii hari
+hari	other	hari hari harii
+hari	subject	hari harii hariii
+hari	other	hari hariii harrii
+hari	subject	hari harrii hari
+hari	other	hari hari harii
+hari	subject	hari harii hariii
+hari	other	hari hariii harrii
+hari	subject	hari harrii hari
+hari	other	hari hari harii
+kawada	subject	kawada kewada kawda
+kawada	other	kawada kawda kwd
+kawada	subject	kawada kwd kawadaa
+kawada	other	kawada kawadaa kawatha
+kawada	subject	kawada kawatha kawada
+kawada	other	kawada kawada kewada
+kawada	subject	kawada kewada kawda
+kawada	other	kawada kawda kwd
+kawada	subject	kawada kwd kawadaa
+kawada	other	kawada kawadaa kawatha
+kawada	subject	kawada kawatha kawada
+kawada	other	kawada kawada kewada
+machan	subject	machan machang mchn
+machan	other	machan mchn machaan
+machan	subject	machan machaan machan
+machan	other	machan machan machang
+machan	subject	machan machang mchn
+machan	other	machan mchn machaan
+machan	subject	machan machaan machan
+machan	other	machan machan machang
+machan	subject	machan machang mchn
+machan	other	machan mchn machaan
+machan	subject	machan machaan machan
+machan	other	machan machan machang
+mokada	subject	mokada mokadha mkd
+mokada	other	mokada mkd mokadaa
+mokada	subject	mokada mokadaa mokada
+mokada	other	mokada mokada mokadha
+mokada	subject	mokada mokadha mkd
+mokada	other	mokada mkd mokadaa
+mokada	subject	mokada mokadaa mokada
+mokada	other	mokada mokada mokadha
+mokada	subject	mokada mokadha mkd
+mokada	other	mokada mkd mokadaa
+mokada	subject	mokada mokadaa mokada
+mokada	other	mokada mokada mokadha
+nangi	subject	nangi nangee nange
+nangi	other	nangi nange ngi
+nangi	subject	nangi ngi nangi
+nangi	other	nangi nangi nangee
+nangi	subject	nangi nangee nange
+nangi	other	nangi nange ngi
+nangi	subject	nangi ngi nangi
+nangi	other	nangi nangi nangee
+nangi	subject	nangi nangee nange
+nangi	other	nangi nange ngi
+nangi	subject	nangi ngi nangi
+nangi	other	nangi nangi nangee
+oyata	subject	oyata oyaata oyta
+oyata	other	oyata oyta oyath
+oyata	subject	oyata oyath oyata
+oyata	other	oyata oyata oyaata
+oyata	subject	oyata oyaata oyta
+oyata	other	oyata oyta oyath
+oyata	subject	oyata oyath oyata
+oyata	other	oyata oyata oyaata
+oyata	subject	oyata oyaata oyta
+oyata	other	oyata oyta oyath
+oyata	subject	oyata oyath oyata
+oyata	other	oyata oyata oyaata
+filler	subject	ok
+filler	other	good night
+filler	subject	party tonight
+filler	other	thorana machan
+filler	subject	kohedha yamu
+filler	other	ahanna kohoma
+filler	subject	puluwan hodama
+filler	other	mata api
+filler	subject	wenna inne
+filler	other	kiyala wadi
+filler	subject	lamai mey
+filler	other	thawa yana
+filler	subject	gala bala
+filler	other	da ne mata
+filler	subject	kawa wenna
+filler	other	giya yanne
+filler	subject	ow kohedha
+filler	other	thama mata
+filler	subject	api kawa
+filler	other	ok
+filler	subject	good night
+filler	other	party tonight
+filler	subject	thorana machan
+filler	other	kohedha yamu
+filler	subject	ahanna kohoma
+filler	other	puluwan hodama
+filler	subject	mata api
+filler	other	wenna inne
+filler	subject	kiyala wadi
+filler	other	lamai mey
+filler	subject	thawa yana
+filler	other	gala bala
+filler	subject	da ne mata
+filler	other	kawa wenna
+filler	subject	giya yanne
+filler	other	ow kohedha
+filler	subject	thama mata
+filler	other	api kawa
+filler	subject	ok
+filler	other	good night

@@ -1,0 +1,73 @@
+{
+  "participants": [
+    {
+      "name": "Kamani Silva"
+    },
+    {
+      "name": "Nuwan Perera"
+    }
+  ],
+  "messages": [
+    {
+      "sender_name": "Kamani Silva",
+      "timestamp_ms": 1735660800000,
+      "content": "machan à¶¸à·šà¶š à¶šà·œà·„à·œà¶¸à¶¯ ðŸ˜€",
+      "type": "Generic"
+    },
+    {
+      "sender_name": "Nuwan Perera",
+      "timestamp_ms": 1735660740000,
+      "content": "à·„à·œà¶³à¶ºà·’",
+      "type": "Generic"
+    },
+    {
+      "sender_name": "Kamani Silva",
+      "timestamp_ms": 1735660780000,
+      "content": "à¶½à·ƒà·Šà·ƒà¶±à¶ºà·’",
+      "type": "Generic"
+    },
+    {
+      "sender_name": "Nuwan Perera",
+      "timestamp_ms": 1735660820000,
+      "content": "thorana machan",
+      "type": "Generic"
+    },
+    {
+      "sender_name": "Kamani Silva",
+      "timestamp_ms": 1735660860000,
+      "content": "Nuwan Perera reacted 👍 to your message.",
+      "type": "Generic"
+    },
+    {
+      "sender_name": "Nuwan Perera",
+      "timestamp_ms": 1735660900000,
+      "content": "",
+      "type": "Generic",
+      "photos": [
+        {
+          "uri": "photos/1700000001.jpg"
+        }
+      ]
+    },
+    {
+      "sender_name": "Kamani Silva",
+      "timestamp_ms": 1735660940000,
+      "content": "call me on 0771234567",
+      "type": "Generic"
+    },
+    {
+      "sender_name": "Kamani Silva",
+      "timestamp_ms": 1735660960000,
+      "content": "machan ð",
+      "type": "Generic"
+    },
+    {
+      "sender_name": "Nuwan Perera",
+      "timestamp_ms": 1735660700000,
+      "content": "hi kamani",
+      "type": "Generic"
+    }
+  ],
+  "title": "Kamani Silva",
+  "thread_path": "inbox/kamanisilva_123"
+}
